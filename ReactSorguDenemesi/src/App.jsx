@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import axios from "axios";
 
 function App() {
@@ -134,4 +134,4 @@ function App() {
   );
 }
 
-export default App;
+export default App;
