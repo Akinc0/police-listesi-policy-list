@@ -1,5 +1,5 @@
 // Basit backend (sunucu): React uygulamasına poliçe listesini gönderir.
-// Çalıştırmak için: npm install  →  npm start
+// Çalıştırmak için: önce npm install, ardından npm start
 import express from "express";
 import cors from "cors";
 import { policies } from "./data.js";
@@ -11,7 +11,7 @@ const PORT = 3000;
 // bu sunucuya istek atabilmesine izin verir.
 app.use(cors());
 
-// GET /policies → tüm poliçeleri JSON olarak döndür
+// GET /policies: tüm poliçeleri JSON olarak döndür
 app.get("/policies", (req, res) => {
   res.json(policies);
 });
